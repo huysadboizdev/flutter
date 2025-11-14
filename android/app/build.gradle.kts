@@ -5,13 +5,8 @@ plugins {
     id("dev.flutter.flutter-gradle-plugin")
 }
 
-
-defaultConfig {
-    applicationId "com.example.hikeapp"
-    minSdkVersion 21
-    targetSdkVersion 34
-}
-
+// KHỐI "defaultConfig" BỊ LỖI ĐÃ BỊ XÓA KHỎI ĐÂY
+// (Không cần 4 dòng: defaultConfig, applicationId, minSdkVersion, targetSdkVersion ở đây)
 
 android {
     namespace = "com.example.hikeapp"
@@ -27,6 +22,7 @@ android {
         jvmTarget = JavaVersion.VERSION_11.toString()
     }
 
+    // Đây là khối defaultConfig chính xác và duy nhất bạn cần
     defaultConfig {
         // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
         applicationId = "com.example.hikeapp"
